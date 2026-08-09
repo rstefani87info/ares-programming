@@ -1,0 +1,45 @@
+{
+  "name": "@ares/programming",
+  "version": "1.0.0",
+  "description": "Compatibility wrapper for programming utilities now merged into @ares/scd.",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./index": "./index.js",
+    "./index.js": "./index.js",
+    "./flow": "./flow.js",
+    "./flow.js": "./flow.js",
+    "./object-oriented": "./object-oriented.js",
+    "./object-oriented.js": "./object-oriented.js",
+    "./function-oriented": "./function-oriented.js",
+    "./function-oriented.js": "./function-oriented.js",
+    "./declaration-oriented": "./declaration-oriented.js",
+    "./declaration-oriented.js": "./declaration-oriented.js",
+    "./type": "./type.js",
+    "./type.js": "./type.js",
+    "./git": "./git.js",
+    "./git.js": "./git.js",
+    "./git-flow": "./git-flow.js",
+    "./git-flow.js": "./git-flow.js",
+    "./drivers/ecma": "./drivers/ecma.js",
+    "./drivers/ecma.js": "./drivers/ecma.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test ./test/*.test.js"
+  },
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rstefani87info/ares-programming.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rstefani87info/ares-programming.git/issues"
+  },
+  "homepage": "https://github.com/rstefani87info/ares-programming.git#readme",
+  "dependencies": {
+    "@ares/scd": "workspace:^"
+  }
+}
